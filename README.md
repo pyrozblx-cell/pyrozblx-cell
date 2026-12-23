@@ -1,7 +1,7 @@
 
 <!-- ================= HEADER ================= -->
 
-<h1 align="center">Hi 👋, I'm Vishnuvardhan</h1>
+<h1 align="center">Hi 👋, I'm pyro</h1>
 
 <h3 align="center">
   💻 Programmer | Developer | Tech Enthusiast 🚀
